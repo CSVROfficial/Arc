@@ -1,14 +1,14 @@
 {
-  "version": "3.0.0",
-  "url": "https://github.com/CSVROfficial/Arc/releases/download/v3.0.0/Arc-3.0.0.zip",
-  "notes": "Arc 2.1 \u2014 rebuilt from the ground up\n\nArc has been completely rewritten in Rust. It looks and feels exactly like before, but it's\nlighter, starts faster and uses far less of your PC. The taskbar, the Apps page, every\npop-up, Settings and all the Arc apps were rebuilt from scratch.\n\nWhat's new\n\nLive lyrics\n- Turn on Live lyrics and whatever song you're playing shows its lyrics right on your\n  desktop, synced word by word.\n- Cinematic style by default, or switch on Party mode for rainbow letters that bounce to\n  the beat with notes and sparkles.\n- Lyric effects: about 40 little scenes triggered by the words being sung. Hearts that\n  break on \"fake love,\" a gun shooting through the letters, a door the line walks through,\n  smoke, fire, rain, lightning, money, chains, glitches and more. Works with Japanese songs too.\n- Moving lyrics: each new line appears in a different empty spot on your screen.\n- Game mode: when a game is full screen, lyrics shrink to a small strip at the top so\n  they're never in the way.\n\nNew widgets and gaming extras\n- Photo frame and Steam friends widgets.\n- Controller mode: use a gamepad to open and move around Start.\n- Battery and heat warnings, night glass that warms up in the evening, and an away screen.\n- A mic pill on the taskbar, and right-click the volume to switch speakers or headphones.\n- Progress bars under taskbar icons, and quick search actions (timers, reminders,\n  closing apps, your IP address).\n\nPersonalization\n- Wallpaper Engine support on the new Background page.\n- Choose your accent colour, text size and font, or match your Windows colours.\n- The Arc logo and the glass can follow your accent colour.\n\nArc apps\n- Every Arc app was rebuilt: Task Manager, Files, Photos, Player, Terminal, Notepad,\n  Calculator, Clock, Settings and Tools.\n- Windows' own File Explorer, Task Manager and other tools can now open in their Arc\n  versions automatically.\n- App glass now updates live with what's behind it.\n- A quick-buttons tab on the edge of your screen.\n\nFixes\n- Music info now updates instantly and no longer gets stuck on the wrong song.\n- Desktop icons look sharp instead of small and boxed, and open with a double-click by\n  default.\n- Widgets keep their size and stay above your desktop icons.\n- Steam friends no longer opens Display settings.\n- 12-hour time works properly.\n- Lots of smaller fixes for lag and flicker.\n\nHeads up: Arc is signed with CSVRStudios' own certificate, so Windows may say\n\"Windows protected your PC\" the first time. Click More info \u2192 Run anyway.",
-  "sha256": "ffc4721d253bf6d584df0859a8a4f97d9a220f053c35f2e2c70ac903ed47073f",
-  "size": 7962069,
-  "date": "2026-12-25",
+  "version": "3.1.0",
+  "url": "https://github.com/CSVROfficial/Arc/releases/download/v3.1.0/Arc-3.1.0.zip",
+  "notes": "Arc 3.1.0\n\nMore lyric effects: many more words and phrases now play a little scene as they're sung. Hearts, rain, sunshine, flowers, glitches, healing sparkles, magic stars, rainbows, phones ringing, spirals and more.\nLyrics over games: the lyrics now stay on top of full-screen games instead of hiding behind them.\nParty mode in Game mode: Party mode keeps working while you play, without drifting into the middle of the screen.\nSmoother lyrics: they now move at up to about 60 frames a second.\nSmall fixes and speed improvements.",
+  "sha256": "af17406f19a41833c2418c1a16fbc2381aa38d315ff57ab55edcd0e1ffb2c609",
+  "size": 8044714,
+  "date": "2026-12-26",
   "signer": "CN=Arc, O=CSVRStudios, C=US",
   "setup": {
-    "url": "https://github.com/CSVROfficial/Arc/releases/download/v3.0.0/Arc-Setup-3.0.0.exe",
-    "sha256": "2855c1d06b609921d1788405bf41f5b829b1f40e5126925a62a2465740477d61",
-    "size": 9062192
+    "url": "https://github.com/CSVROfficial/Arc/releases/download/v3.1.0/Arc-Setup-3.1.0.exe",
+    "sha256": "57c2f9b89ea41c91faecb30b873fc1f43f2e7ac0201df9aa8468c79e117ca866",
+    "size": 9144328
   }
 }
