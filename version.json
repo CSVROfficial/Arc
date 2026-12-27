@@ -1,14 +1,14 @@
 {
-  "version": "3.1.0",
-  "url": "https://github.com/CSVROfficial/Arc/releases/download/v3.1.0/Arc-3.1.0.zip",
-  "notes": "Arc 3.1.0\n\nMore lyric effects: many more words and phrases now play a little scene as they're sung. Hearts, rain, sunshine, flowers, glitches, healing sparkles, magic stars, rainbows, phones ringing, spirals and more.\nLyrics over games: the lyrics now stay on top of full-screen games instead of hiding behind them.\nParty mode in Game mode: Party mode keeps working while you play, without drifting into the middle of the screen.\nSmoother lyrics: they now move at up to about 60 frames a second.\nSmall fixes and speed improvements.",
-  "sha256": "af17406f19a41833c2418c1a16fbc2381aa38d315ff57ab55edcd0e1ffb2c609",
-  "size": 8044714,
+  "version": "3.2.0",
+  "url": "https://github.com/CSVROfficial/Arc/releases/download/v3.2.0/Arc-3.2.0.zip",
+  "notes": "2 New Hidden Shows",
+  "sha256": "e4fa90595d69cbce4975e21378cea26840c174d238e4aa0cea78b9cd6a4647c9",
+  "size": 8136222,
   "date": "2026-12-26",
   "signer": "CN=Arc, O=CSVRStudios, C=US",
   "setup": {
-    "url": "https://github.com/CSVROfficial/Arc/releases/download/v3.1.0/Arc-Setup-3.1.0.exe",
-    "sha256": "57c2f9b89ea41c91faecb30b873fc1f43f2e7ac0201df9aa8468c79e117ca866",
-    "size": 9144328
+    "url": "https://github.com/CSVROfficial/Arc/releases/download/v3.2.0/Arc-Setup-3.2.0.exe",
+    "sha256": "4cde1e109b622a64f13add3fd53d55dfb91b2a0f55ae087f21bbf811fd70e20d",
+    "size": 9235832
   }
 }
